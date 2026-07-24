@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.putrapebrianonurba.posubin.features.marketing.dash_cashier.presentation.DashboardCashierAnalyticsViewModel

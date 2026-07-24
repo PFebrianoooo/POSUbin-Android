@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.putrapebrianonurba.posubin.features.production.dash_demand.presentation.DashboardDemandDetailViewModel

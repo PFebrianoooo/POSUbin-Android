@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.putrapebrianonurba.posubin.features.administration.dash_warehouse.presentation.DashboardWarehouseDemandHistoryDetailViewModel
